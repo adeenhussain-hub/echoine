@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoLine - Join Chat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="logo">
+                <h1><i class="fas fa-broadcast-tower"></i> EchoLine</h1>
+                <p>Connect with your community</p>
+            </div>
+            <form action="chat.html">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" placeholder="Enter your username" required>
+                    <label for="email" class="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+
+                </div>
+                <div class="form-group">
+                    <label for="room">Select Room</label>
+                    <select name="room" id="room" required>
+                        <option value="Develpment">Develpment</option>
+                        <option value="UI/UX-Designing">UI/UX Designing</option>
+                        <option value="Graphic-Designing">Graphic Designing</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="Adminitration">Adminitration</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">
+                    Join Chat <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

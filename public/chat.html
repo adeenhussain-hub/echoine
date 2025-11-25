@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoLine - Chat Room</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="chat-header-left">
+                    <h1><i class="fas fa-broadcast-tower"></i> EchoLine</h1>
+                </div>
+                <a href="index.html" class="btn-leave">
+                    <i class="fas fa-sign-out-alt"></i> Leave Room
+                </a>
+            </div>
+            <div class="chat-body">
+                <div class="sidebar">
+                    <div class="sidebar-section">
+                        <h3><i class="fas fa-hashtag"></i> Room</h3>
+                        <div class="room-badge"></div>
+                    </div>
+                    <div class="sidebar-section">
+                        <h3><i class="fas fa-users"></i> Online Users</h3>
+                        <ul class="users-list">
+                            <!-- <li class="user-item">
+                                <div class="user-avatar">A</div>
+                                <span class="user-name">Alex</span>
+                            </li>
+                            <li class="user-item">
+                                <div class="user-avatar">S</div>
+                                <span class="user-name">Sarah</span>
+                            </li>
+                            <li class="user-item">
+                                <div class="user-avatar">M</div>
+                                <span class="user-name">Mike</span>
+                            </li>
+                            <li class="user-item">
+                                <div class="user-avatar">J</div>
+                                <span class="user-name">Jessica</span>
+                            </li>
+                            <li class="user-item">
+                                <div class="user-avatar">D</div>
+                                <span class="user-name">David</span>
+                            </li> -->
+                        </ul>
+                    </div>
+                </div>
+                <div class="messages-container">
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <form class="chat-form" id="chat-form">
+                    <input type="text" class="chat-input" id="msg" placeholder="Type your message..." required autocomplete="off">
+                    <button type="submit" class="btn-send">
+                        <span>Send</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qs/6.14.0/qs.min.js" integrity="sha512-6yLIYbXqyvjSDYNO1pgBRjwWPBw66kMOb+sHqrvn457+iJiret0PeHzUlpLKHH0fYzX9bxGtPDqQ84xKrhEYSQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
